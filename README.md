@@ -1,0 +1,1 @@
+# infrared-power-equipment-detection
